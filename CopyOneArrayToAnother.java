@@ -1,0 +1,14 @@
+public class CopyOneArrayToAnother {
+    public static void main(String[] args) {
+        int[] arr = { 12, 3, 4, 5, 6, 76, 5, 5 };
+        int[] copy = new int[arr.length];
+        for (int i = 0; i < arr.length; i++) {
+            copy[i] = arr[i];
+        }
+        System.out.println("Copied Array: ");
+        for (int num : copy) {
+            System.out.println(num + "");
+        }
+        System.out.println();
+    }
+}
